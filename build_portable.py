@@ -74,11 +74,13 @@ def main() -> None:
 
     print("copy application ...")
     shutil.copytree(ROOT / "app", DIST / "app", ignore=ignore_factory("__pycache__"))
-    for name in ("hub.py", "start_app.py", "run.py"):
+    for name in ("hub.py", "start_app.py", "run.py", "README.md", "README.zh-CN.md", "LICENSE", "THIRD_PARTY_NOTICES.md"):
         shutil.copy2(ROOT / name, DIST / name)
     shutil.copytree(ROOT / "tools", DIST / "tools", ignore=ignore_factory())
     if (ROOT / "docs").exists():
-        shutil.copytree(ROOT / "docs", DIST / "docs", ignore=ignore_factory())
+        # Screenshots in the working tree may contain personal data; only ship
+        # the app icon and license texts in the release folder.
+        shutil.copytree(ROOT / "docs", DIST / "docs", ignore=shutil.ignore_patterns("*.png"))
 
     print("copy Python runtime ...")
     runtime = DIST / "runtime"
