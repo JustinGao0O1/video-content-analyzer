@@ -1,0 +1,16 @@
+.venv/
+models/
+data/
+__pycache__/
+*.pyc
+.ruff_cache/
+*.log
+tools/ffmpeg.exe
+*.exe
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+accounts.json
+账户信息.txt
+docs/*.png
