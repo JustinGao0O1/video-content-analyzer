@@ -61,6 +61,8 @@ python run.py
 
 Then open <http://127.0.0.1:8765>. `python run.py --no-browser` starts without opening a browser tab.
 
+On first launch the app creates two local accounts: `account1` / `Guanxi@2026A` and `account2` / `Guanxi@2026B`. Change the password after signing in. Both accounts keep separate databases, reports and login sessions.
+
 On a packaged Windows build, double-click `启动.bat`. See the Releases page for downloadable builds.
 
 ## Configuration

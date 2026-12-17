@@ -61,6 +61,8 @@ python run.py
 
 浏览器打开 <http://127.0.0.1:8765>。`python run.py --no-browser` 可只启动服务不自动打开页面。
 
+首次启动会创建两个本地账户：`account1` / `Guanxi@2026A`、`account2` / `Guanxi@2026B`。登录后请修改密码。两个账户的数据库、报告和平台登录状态互相独立。
+
 Windows 打包版直接双击 `启动.bat`。可在 Releases 页面下载打包版本。
 
 ## 设置
